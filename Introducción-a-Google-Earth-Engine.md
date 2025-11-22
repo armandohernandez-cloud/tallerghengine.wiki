@@ -17,3 +17,6 @@ Introducir a los participantes al entorno de Google Earth Engine y enseñarles a
 
 * Exportar una imagen o gráfica de resultados.
 
+**¿Que es Google Earth Engine?**
+
+Earth Engine es una herramienta potente para el análisis geoespacial a escala planetaria y se ha utilizado para tareas relacionadas con el clima, la sustentabilidad y la ciencia ambiental, así como para el trabajo de impacto durante más de una década. Analiza y visualiza conjuntos de datos geoespaciales. Extrae información de más de 80 petabytes de datos de Data Catalog de Earth Engine, o usa el tuyo.
