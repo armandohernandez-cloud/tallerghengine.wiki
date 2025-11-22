@@ -3,7 +3,7 @@ Introducir a los participantes al entorno de Google Earth Engine y enseñarles a
 
 **Objetivos específicos.**
 
-* Explicar qué es Google Earth Engine y sus principales ventajas.
+* Explicar qué es Google Earth Engine.
 
 * Mostrar cómo acceder al Code Editor.
 
