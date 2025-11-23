@@ -1,0 +1,1 @@
+Bienvenido a esta wiki, en la que tienes acceso a información sobre el uso de la plataforma Earth Engine.
